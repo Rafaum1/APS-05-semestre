@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Monitoramento Ambiental</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+<script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+
+</head>
+
+<body>
+
+<div id="app">
+
+<div id="sidebar">
+
+<h2>Equipes</h2>
+
+<div class="user">Inspetor Salesópolis</div>
+<div class="user">Inspetor Tietê</div>
+<div class="user">Secretaria Ambiental</div>
+
+</div>
+
+<div id="chatArea">
+
+<div id="header">
+Monitoramento do Rio Tietê
+</div>
+
+<div id="messages"></div>
+
+<div id="preview"></div>
+
+<div id="inputArea">
+
+<input type="file" id="fileInput">
+
+<input id="messageInput" placeholder="Digite uma mensagem...">
+
+<button onclick="sendMessage()">➤</button>
+
+<button onclick="sendLocation()">📍</button>
+
+<button onclick="startCamera()">📷</button>
+
+</div>
+
+<div id="reportBox">
+
+<b>Reportar problema ambiental</b>
+
+<textarea id="reportText" placeholder="Descreva o problema encontrado..."></textarea>
+
+<button onclick="sendReport()">Enviar relatório</button>
+
+</div>
+
+</div>
+
+</div>
+
+<video id="camera" autoplay></video>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
